@@ -1,0 +1,6 @@
+{
+  "name": "Gut & Ulcer Tracker",
+  "description": "Offline-first longitudinal personal health monitor to log bowel movements, individual oral ulcers, and contextual factors with time-lag statistical analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
